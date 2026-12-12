@@ -1,0 +1,21 @@
+{
+  "name": "playwright_final_project",
+  "version": "1.0.0",
+  "description": "Final project from playwright academy",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MilosHub2/Playwright_final_project.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MilosHub2/Playwright_final_project/issues"
+  },
+  "homepage": "https://github.com/MilosHub2/Playwright_final_project#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
