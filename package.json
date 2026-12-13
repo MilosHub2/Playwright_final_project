@@ -9,13 +9,17 @@
     "url": "git+https://github.com/MilosHub2/Playwright_final_project.git"
   },
   "keywords": [],
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/MilosHub2/Playwright_final_project/issues"
   },
   "homepage": "https://github.com/MilosHub2/Playwright_final_project#readme",
   "devDependencies": {
+    "@faker-js/faker": "^10.6.0",
     "@playwright/test": "^1.66.0",
     "@types/node": "^26.6.12"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
   }
 }

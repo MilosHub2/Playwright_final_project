@@ -4,7 +4,7 @@ import { RegistrationPage } from "./registration_page.ts";
 
 export class LoginPage {
   private readonly page: Page;
-  private readonly url = "https://tegb-frontend-88542200c6db.herokuapp.com/";
+  private readonly url = process.env.TEGB_FRONTEND_URL!;
   private readonly userNameInput: Locator;
   private readonly passwordInput: Locator;
   private readonly loginButton: Locator;
