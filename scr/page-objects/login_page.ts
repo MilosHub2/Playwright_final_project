@@ -14,13 +14,15 @@ export class LoginPage {
 
   constructor(page: Page) {
     this.page = page;
-    this.userNameInput = page.locator('[data-testid="username-input"]');
-    this.passwordInput = page.locator('[data-testid="password-input"]');
-    this.loginButton = page.locator('[data-testid="submit-button"]');
-    this.registrationButton = page.locator('[data-testid="register-button"]');
-    this.loginPageHeader = page.locator('[data-testid="login-title"]');
+    this.userNameInput = page.locator('input[data-testid="username-input"]');
+    this.passwordInput = page.locator('input[data-testid="password-input"]');
+    this.loginButton = page.locator('button[data-testid="submit-button"]');
+    this.registrationButton = page.locator(
+      'button[data-testid="register-button"]',
+    );
+    this.loginPageHeader = page.locator('h1[data-testid="login-title"]');
     this.successfulRegistrationMessage = page.locator(
-      '[data-testid="success-message"]',
+      'div[data-testid="success-message"]',
     );
   }
 
@@ -50,9 +52,11 @@ export class LoginPage {
   }
 
   async loginIntoPage(username: string, password: string) {
-    await this.userNameInput.fill(username);
-    await this.passwordInput.fill(password);
-    await this.loginButton.click();
+    await test.step("Login into application", async () => {
+      await this.userNameInput.fill(username);
+      await this.passwordInput.fill(password);
+      await this.loginButton.click();
+    });
     return new DashboardPage(this.page);
   }
 

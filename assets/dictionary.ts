@@ -7,7 +7,10 @@ export const tegbTexts = {
     successfulRegistrationMessage: "Registrace úspěšná! Vítejte v TEG#B",
   },
   dashboard: {
-    welcomeHeader: "Vítej v testovací aplikaci Tredgate Project",
+    header: "TEG#B Dashboard",
     appName: "TEG Project Management",
+  },
+  editprofile: {
+    header: "Detaily Profilu",
   },
 };

@@ -12,15 +12,15 @@ export class RegistrationPage {
 
   constructor(page: Page) {
     this.page = page;
-    this.userNameInput = page.locator('[data-testid="username-input"]');
-    this.passwordInput = page.locator('[data-testid="password-input"]');
-    this.emailInput = page.locator('[data-testid="email-input"]');
-    this.registerButton = page.locator('[data-testid="submit-button"]');
+    this.userNameInput = page.locator('input[data-testid="username-input"]');
+    this.passwordInput = page.locator('input[data-testid="password-input"]');
+    this.emailInput = page.locator('input[data-testid="email-input"]');
+    this.registerButton = page.locator('button[data-testid="submit-button"]');
     this.backToLoginButton = page.locator(
-      '[data-testid="back-to-login-button"]',
+      'button[data-testid="back-to-login-button"]',
     );
     this.registrationPageHeader = page.locator(
-      '[data-testid="registration-title"]',
+      'h1[data-testid="registration-title"]',
     );
   }
 
