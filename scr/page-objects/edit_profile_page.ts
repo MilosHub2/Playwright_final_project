@@ -86,5 +86,6 @@ export class EditProfilePage {
       this.editProfilePageHeader,
       "Editprofile page header should have text",
     ).toHaveText(headerText);
+    return this;
   }
 }
