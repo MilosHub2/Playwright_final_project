@@ -49,17 +49,17 @@ test.describe("Data driven tests - Bank account balance", () => {
       expect(loginResponse.status()).toBe(201);
 
       const responseBody = await loginResponse.json();
-      const accesToken = responseBody.access_token;
+      const accessToken = responseBody.access_token;
 
-      expect(accesToken).toBeTruthy();
+      expect(accessToken).toBeTruthy();
       // Create Bank Account api
       const accountResponse = await bankAccountApi.createAccount(
-        accesToken,
+        accessToken,
         accountData.balance,
       );
 
       expect(accountResponse.status()).toBe(201);
-      const accountRespnseBody = await accountResponse.json();
+      const accountResponseBody = await accountResponse.json();
 
       // Login and verify account
       await loginPage
@@ -69,7 +69,7 @@ test.describe("Data driven tests - Bank account balance", () => {
             .assertDashboardHeader(tegbTexts.dashboard.header)
             .then((dashboard) =>
               dashboard.assertBankAccountDetails(
-                accountRespnseBody.accountNumber,
+                accountResponseBody.accountNumber,
                 accountData.balance,
                 accountType,
               ),

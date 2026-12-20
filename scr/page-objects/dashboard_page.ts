@@ -67,9 +67,6 @@ export class DashboardPage {
       'button[data-testid="menu-transactions"]',
     );
     this.menuSupport = page.locator('a[data-testid="menu-support"]');
-    this.accountsSection = page.locator(
-      'main[data-testid="dashboard-content"]',
-    );
     this.profileDetailsTitle = page.locator(
       'h2[data-testid="profile-details-title"]',
     );
